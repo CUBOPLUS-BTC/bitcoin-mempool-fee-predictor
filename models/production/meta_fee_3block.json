@@ -2,20 +2,20 @@
   "horizon": "3block",
   "xgb_metrics": {
     "horizon_blocks": 3,
-    "mse": 15431.590451010008,
-    "rmse": 124.22395280705733,
-    "mae": 112.60825983683269,
+    "mse": 16194.221129247553,
+    "rmse": 127.25651704037618,
+    "mae": 119.13166999816895,
     "r2": 0.0,
     "block_inclusion_accuracy": 1.0,
-    "avg_overpay_sat_vb": 112.60825983683269,
-    "median_overpay_sat_vb": 100.3242073059082,
+    "avg_overpay_sat_vb": 119.13166999816895,
+    "median_overpay_sat_vb": 125.77003479003906,
     "avg_underpay_sat_vb": 0.0,
-    "overpay_mape": 11260.82598368327,
+    "overpay_mape": 11913.166999816895,
     "within_10pct": 0.0,
     "within_20pct": 0.0,
     "within_50pct": 0.0,
-    "asymmetric_loss": 4629.477135303002,
-    "mape": 11260.82598368327
+    "asymmetric_loss": 4858.266338774266,
+    "mape": 11913.166999816895
   },
   "lgb_metrics": {
     "horizon_blocks": 3,
